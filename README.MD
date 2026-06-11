@@ -1,1 +1,1 @@
-SynapseFlow is a python ML research project designed to act as a workbench for the development and testing and launching of ML applications. Currently this project is in its initial research stages and while a simple framework is provided it may change overtime.
+SynapseFlow is a python ML research project designed to act as a workbench for the development, testing, and launching of ML applications. Currently this project is in its initial research stages and while a simple framework is provided it may change overtime.
